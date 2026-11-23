@@ -1,0 +1,4 @@
+[
+  {"id": "1", "name": "Alice", "city": "Chernivtsi", "updatedAt": "2026-11-23T12:00:00Z"},
+  {"id": "2", "name": "Bob", "city": "Lviv", "updatedAt": "2026-11-23T12:00:00Z"}
+]
